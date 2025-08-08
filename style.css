@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Modak&family=Press+Start+2P&family=Prosto+One&family=Rubik+Iso&family=Sarala:wght@400;700&display=swap");
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  transition: 1s;
+}
+:root {
+  --custom-Font: "Modak", system-ui;
+  --color--text:orangered;
+}
+body {
+  width: 100%;
+  height: max-content;
+  background-color: rgb(20, 20, 20);
+}
+header {
+  width: 100%;
+  height: 12vh;
+  padding: 5px;
+  box-shadow: rgba(113, 109, 109, 0.25) 0px 14px 28px, rgba(161, 153, 153, 0.22) 0px 10px 10px;
+
+}
+
+li {
+  font-family: var(--custom-Font);
+  font-size: 40px;
+  float: left;
+  margin-left: 40px;
+}
+li a {
+  color: var(--color--text);
+}
+li a:hover{
+  color: rgb(242, 255, 0);
+}
+#hero {
+  width: 100%;
+  height: max-content;
+  padding: 25px;
+  text-align:end;
+  color: whitesmoke;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#hero div {
+  background: url(image/webarebears-main.jpg);
+}
+#hero button{
+  padding: 1rem;
+  border: 5px solid rgb(255, 113, 4);
+  border-radius: 200px;
+  margin-bottom: 10px;
+  background-color: rgba(234, 208, 164, 0.208);
+}
+#hero button:hover{
+  border: 4px solid rgb(242, 255, 0);
+}
+#hero button a{
+  color:var(--color--text);
+  font-weight: bold;
+  font-size: x-large;
+}
+#hero button a:hover{
+  color:white;
+  }
+#bears {
+  margin-top: 20px;
+  width: 100%;
+  height: max-content;
+  padding: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+#bears div{
+  width: 50%;
+  background-color: rgba(206, 201, 201, 0.195);
+  box-shadow: rgba(216, 141, 1, 0.24) 0px 3px 8px;
+  border-radius: 100px;
+  margin: 10px;
+  padding: 2.5rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+  color: whitesmoke;
+ 
+}
+#bears h2{
+  color: var(--color--text);
+}
+.wiki{
+  padding: 1rem;
+  width: 20%;
+  margin-left: 500px;
+  margin-bottom: 10px;
+  background-color: black;
+  border: white solid 2px;
+  font-family: var(--custom-Font);
+   font-size: 2rem;
+   
+}
+.wiki a{
+  color: yellow;
+}
+.wiki:hover{
+  background-color: var(--color--text);
+
+  border: none;
+}
+.wiki a:hover{
+  color: rgb(0, 0, 0);
+}
+footer {
+  height: 20vh;
+  color: aliceblue;
+  text-align: end;
+  padding: 2rem;
+  background-color: rgba(41, 40, 40, 0.738);
+}
+footer a {
+  color: skyblue;
+  font-size: large;
+}
